@@ -1,0 +1,29 @@
+# OpenSCAD generated exports
+*.stl
+*.3mf
+*.amf
+*.off
+*.csg
+*.dxf
+*.svg
+*.png
+
+specifikacia.txt
+
+# Slicer/project generated files
+*.gcode
+*.bgcode
+*.ufp
+
+# Temporary and backup files
+*~
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
